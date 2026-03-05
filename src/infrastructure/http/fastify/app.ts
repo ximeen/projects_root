@@ -1,6 +1,6 @@
-import fastify from "fastify";
 import cors from "@fastify/cors";
 import helmet from "@fastify/helmet";
+import fastify from "fastify";
 import { errorHandle } from "./plugins/error-handler";
 import { userRoutes } from "./routes/user.routes";
 
